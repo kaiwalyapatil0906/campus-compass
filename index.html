@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#241d35"><meta name="description" content="A mobile-first campus wayfinding guide for VIVA College students and visitors.">
+  <title>Campus Compass | VIVA College</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#top" aria-label="Campus Compass home"><span class="brand-mark">✦</span><span>Campus Compass<small>VIVA COLLEGE · VIRAR</small></span></a><a class="top-link" href="#quick-links">Quick links ↗</a></header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy"><p class="eyebrow">A FRIENDLY CAMPUS GUIDE</p><h1>Find your place.<br><em>Find your way.</em></h1><p class="lede">Search rooms, explore floors and get a clearer picture of the campus before you arrive.</p>
+        <label class="searchbox"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search room number, lab, office…" autocomplete="off"><button id="clearSearch" type="button" aria-label="Clear search">×</button></label>
+        <p class="search-hint">Try “Library”, “Room 317”, “Principal” or “Physics Lab”.</p>
+      </div>
+      <div class="hero-photo"><img src="assets/images/college-exterior.jpg" alt="Exterior view of the college building"><span class="photo-tag">Campus exterior</span></div>
+    </section>
+
+    <section class="wrap section" id="browse"><div class="section-heading"><div><p class="eyebrow">EXPLORE</p><h2>Browse by floor</h2></div><p class="muted">Choose a floor to see its listed rooms and facilities.</p></div><div id="floorButtons" class="floor-grid"></div></section>
+
+    <section class="wrap section" id="resultsSection"><div class="section-heading"><div><p class="eyebrow">CAMPUS DIRECTORY</p><h2 id="resultsTitle">Popular places</h2></div><span id="resultCount" class="count"></span></div><div class="directory-tools"><label class="filter-label" for="categoryFilter">Category</label><select id="categoryFilter" class="category-filter"><option value="All categories">All categories</option></select></div><div id="placeList" class="place-grid"></div><p id="noResults" class="empty hidden">No matching places. Try a room number or a shorter keyword.</p></section>
+
+    <section class="wrap section gallery-section" id="gallery"><div class="section-heading"><div><p class="eyebrow">CAMPUS IN PICTURES</p><h2>Photo gallery</h2></div><p class="muted">General campus views. Photos are not assigned to individual rooms unless confirmed.</p></div><div id="photoGallery" class="gallery-grid"></div></section>
+
+    <section class="wrap section" id="quick-links"><div class="section-heading"><div><p class="eyebrow">OFFICIAL RESOURCES</p><h2>Quick Links & Official QR Codes</h2></div><p class="muted">Scan with a phone camera or open the link directly.</p></div><div id="qrGrid" class="qr-grid"></div><p class="footnote">Admission dates and portals can change. Always check the college notice before applying.</p></section>
+
+    <section class="wrap note-panel"><div><p class="eyebrow">PLEASE NOTE</p><h2>Check the verification label</h2><p>Official room listings confirm a room name and floor, not necessarily its current use or the exact walking route. Student-reported details and approximate guidance are labelled separately. Please confirm uncertain details with college staff before relying on them.</p></div><a href="https://vivacollege.org/" target="_blank" rel="noopener">Official college website ↗</a></section>
+  </main>
+  <footer class="footer"><span>Campus Compass · Student navigation project</span><span>Built with HTML, CSS & JavaScript</span></footer>
+  <dialog id="placeDialog" class="detail-dialog"><button id="closeDialog" class="dialog-close" aria-label="Close">×</button><div id="placeDetail"></div></dialog>
+  <script src="places.js"></script><script src="app.js"></script>
+</body></html>
